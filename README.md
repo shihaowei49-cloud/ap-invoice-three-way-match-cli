@@ -60,6 +60,6 @@ node --input-type=module -e 'import { readFileSync } from "node:fs"; import { ma
 
 To preview the demo, run `python3 -m http.server --bind 127.0.0.1 --directory docs` and visit `http://127.0.0.1:8000/`. Copy `src/index.js` to `docs/lib.js` when the source changes before publishing the `docs/` directory.
 
-Related tools include [ThreeWayMatchPack](https://threewaymatch.shihaoeth.site/?utm_source=github_oss&utm_medium=repo_pages&utm_campaign=quality_wave_7) and [StatementPack](https://statementpack.shihaoeth.site/?utm_source=github_oss&utm_medium=repo_pages&utm_campaign=quality_wave_7).
+Related tools include [ThreeWayMatchPack](https://threewaymatch.aldersuite.com/?utm_source=github_oss&utm_medium=repo_pages&utm_campaign=quality_wave_7) and [StatementPack](https://statementpack.aldersuite.com/?utm_source=github_oss&utm_medium=repo_pages&utm_campaign=quality_wave_7).
 
 [MIT license](LICENSE)
